@@ -1,0 +1,19 @@
+data/
+screenshots/tmp/
+__pycache__/
+*.pyc
+.wrangler/
+node_modules/
+.DS_Store
+secrets/
+
+# Secrets and local environment (never commit)
+.env
+.env.*
+!.env.example
+secrets/
+.secrets/
+*.pem
+*.key
+data/
+screenshots/
